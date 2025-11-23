@@ -1,0 +1,4 @@
+# Ignorar ficheros de notas
+*.txt
+# Ignorar logs
+*.log
